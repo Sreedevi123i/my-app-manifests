@@ -1,0 +1,15 @@
+# Create a sample service.yaml
+cat > service.yaml << 'EOF'
+apiVersion: v1
+kind: Service
+metadata:
+  name: sample-service
+  namespace: sree-dev-ns
+spec:
+  selector:
+    app: sample-app
+  ports:
+  - port: 80
+    targetPort: 80
+  type: ClusterIP
+EOF

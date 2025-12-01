@@ -1,0 +1,7 @@
+# Create namespace.yaml file
+cat > namespace.yaml << 'EOF'
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: sree-dev-ns
+EOF
